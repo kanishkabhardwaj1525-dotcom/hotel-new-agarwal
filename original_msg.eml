@@ -1,0 +1,126 @@
+Delivered-To: kanishkabhardwaj.1525@gmail.com
+Received: by 2002:a05:6802:6715:20b0:68c:76ce:9be8 with SMTP id x21-n2csp9931235occ;
+        Wed, 30 Dec 2026 10:51:08 -0800 (PST)
+X-Received: by 2002:a05:690c:95:b0:8ab:2f89:32e0 with SMTP id 00721157ae682-8b91936360cmr71733507b3.57.1798656667963;
+        Wed, 30 Dec 2026 10:51:07 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1798656667; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=SLbx4zTQ1c9fYbwDX34rdv2+P/jS0UO7GHRrnG3PcnI3NIPZBlONeEU9r8c0mhPeQg
+         YY0I2FUe+V/RPKr/5G+tLMYSZAKsqSZzaHKLZlBYcM5QAK6wuwlcW56Tfeg1rAvyIoXS
+         9ZCvwSDsQLQbPvpTPCgWsf+6kMfPZcvCh2gO3iFh7l81Z4NIYFZsx6OszX9uUTbSTsqg
+         /iVd6pRPDHAGmf/cfgQKk24dqSRbdbVPDx/YBV22mJDDHj8lZ3OVgYEHxtJ4RmWbrqnq
+         IFv7ub8UuKrCiBPrtVthq47nV/3fpZwBkSCueFsMCSrBhEdncXrdHBVRMPPqYvcXvLbz
+         dMWw==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=J94FY+FuSZYZjdd7wBjKPatfCAN0/GgBfvB9r6XVaIw=;
+        fh=Y1GnTwBtf8zJ9BpUOvkjApgxhCBaRUcZfdGtWDZCBFc=;
+        b=TOFaSlprncltL+oLp+14VgJVCRinVKZIRfU4aFpBsgM5sNyNI4t59LnKDboQ4emKNC
+         ZEBqT3zwSK4G7GTkE5LQnrUlw6b82nebxHSoM6tWbUlQR8Hbe8Req9/1bKHBIcsqrqvu
+         njcqqbVPjuY9on5uCsxFbvbUZCwt/jWsM7l/DFdTYYEipLfNHo1fUzj+5fPXDXryJUq5
+         xsfFSu9sX/aYCg+GNaM/8PNMSfPuGvLmrc5hnnXwI22cqwcTV/FhT5tim/FtOESdgOLb
+         hVdfEhfQkTiQJCTXetF5k7CVMSeUz5JXLwm9atSWSYIQOLa5+eKxoSa4aFvWn/o3lQ1P
+         6fMw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=Dm6OIUCC;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of kanishka.creats@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=kanishka.creats@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <kanishka.creats@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 00721157ae682-8b8e2ed94f8sor258149537b3.6.2026.12.30.10.51.07
+        for <kanishkabhardwaj.1525@gmail.com>
+        (Google Transport Security);
+        Wed, 30 Dec 2026 10:51:07 -0800 (PST)
+Received-SPF: pass (google.com: domain of kanishka.creats@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20260707 header.b=Dm6OIUCC;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of kanishka.creats@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=kanishka.creats@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1798656667; cv=none;
+        d=google.com; s=arc-20260327;
+        b=FEv/cT0pnaVqrpjw5s9m/bFfPchRAePBIWc6P/9cIaK2gvCXAwfsqWj+22bf2ob58i
+         Ril3tpag1VbDd23+HM/wkJUWqAs4i9Pr1TIvVJJD05DF05Okqc8RZAhRPkNU479fE/qH
+         Kp/+yYxkk5f0WHMVe/iRE/ueIYGRKuw7QZIB61iPYp2lajg0HKRactS1QxKF1oaZ6W4v
+         FIn9rU2Zg0mLbQ5SV+CsiH8pF3enEmNVcRhRWucayvBmw5pGzgnvDvw8MzzXW0LLzcCd
+         84qLJsYBkYYBgCiPNfZXWDSlK3dm5p5Ucbr6WoiM4OfdksZK2axod749x30fmoHywXn3
+         BDDA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=J94FY+FuSZYZjdd7wBjKPatfCAN0/GgBfvB9r6XVaIw=;
+        fh=Y1GnTwBtf8zJ9BpUOvkjApgxhCBaRUcZfdGtWDZCBFc=;
+        b=gYq0jbFG0Vy622Ww5zjGm+cxLUeStgVd1z9hN5yZSISewbmlNxCB1EKgOq6abxJzI9
+         imfrFG+bqgN2aR2OK5rYxIKMEX+wzp/dcFHGUpPeqxJ9LtytCeU2YHBwYg2kDMspXRCr
+         D7bN25z+16pe7grj+TphaZVxEW7pdgFIHMmxQJ4StzAlyS9a0sZEa6ksc3gJLhbZliMV
+         HMCyKd6QDnrNRzgZ1YTnrYlcLaT9kKIgbtnEzH8re0WJShx8x9cMyKqCZWoVXGvN2CpJ
+         afg12Wkbweq+y4B2kKNaB6KFJNyHIM6q27qnBdxKvsiR/Naq21x8IAgGgYYmL3gg8BqO
+         SKFg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20260707; t=1798656667; x=1799261467; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=J94FY+FuSZYZjdd7wBjKPatfCAN0/GgBfvB9r6XVaIw=;
+        b=Dm6OIUCCm9Mpj9HlWfr+CxNM9uck9ESfP4R0GIK8hwEoFo8ZZZCEhQgDKthFa2ieB2
+         V0Fei+3Z1STyCoxWhHR8y5QqPIGWOXiJXIIaaANYlxAYIxBJ1GIzyTZoY4GTJwdRlJRQ
+         00VaN8OvbiIhrtOKPT/TXCc2h8GeMdWmSwWxEl1gzlPDNSzsZ1zUbEW6SRv2ULX7Zw6e
+         5fnl9Xo6MN25BLelUPwZ9SX/QKiePhRc/PqjVTGmn7wEl59SGoSS2srKX6QJhJ2Wpqmi
+         i2434nQRuDk+yZDS9nt3l/IbrntHvrJQ4T79me0upmPBvlksxC2EvoH7q1OfO/EshiVJ
+         sLwQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798656667; x=1799261467;
+        h=content-type:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=J94FY+FuSZYZjdd7wBjKPatfCAN0/GgBfvB9r6XVaIw=;
+        b=itHnGsBwTsrNb7ob+Ky8bxD0AaUsMTxXmiERFDi9QWx170n0sEOiFEY5F7V34q8IyE
+         9yU+e3Kb2+0UKArQ7fIuKY/CB6b9Hzpet/Knsi8KDCmtZp0y23GyxFpSkhAq0C6zl/CH
+         ZbkClP92JqNNaHombnN3VO3+4STY8f5sjtcZb6Bx84GHD1bIhLUoZ0ywjGY5xOJgw2kY
+         4icDLLgT/AoPXCWnsHmMfJBiRu8oPvYNh3n/B/HhPX2jcXAkGl1XXVtlhrDiwaaGE6am
+         GBPQRUZ9jQk0b2zOXVR0BqXkzgpKtcZN8E3y89NxjNGo1U/4uawmdpTK8bNQd3jxnT99
+         617Q==
+X-Gm-Message-State: AB4q+uGlfZYuoMG/2NNTbfxmDscupQ0aKvn693n6jEw345ebsJLGMmqA
+	9qSBqqRYBfxYenI6l2Ea9h6LoO8TwfSghi+/xdKqaD/joj6F1v7xit6v20H1/cYAGRM9PNW+boB
+	4fvcU5uwgcJNRomqn9mq15Jgl20mNCyI2gA==
+X-Gm-Gg: AZFdTZcx2379iKZ5d7za66S+RU8Gw633ivs/aJ24fbd3MVMRAJEcwWwtu3XTkHHvJV3
+	hkfUFD9HQ9XlD5/3eH8+DaGeL09Y6Ej+uH1MP6VY3bPY34sy293LYX9i/U6qFhljPrDyhQ5em3L
+	KisZT7jQhN/71+HIo97jfZxYiiQV/WvMUV7g4LSVIsifAp5j4MUDSVLRe6sbA1dWK7ahX4OqFj/
+	GPx4vfFhqhb6QSzIBoSRV5Q/all/mxRerF7kvzazneDDN/MtkZsdsbU2rDBnMPyt6ZF+aJ54sy1
+	/ydleanXGsc3Db0Jr71RHUzJ/8EFzl/NEKxegGu5t1J9M8XG1yZ70wiNlFKx7GTlFIhYbEPxZeC
+	ikStFKQA79R03uqlCoqFH95kKuRtpLUxaD3S3dt3ddR8fk4U4L/7Dbg9c2hGFBm1lrMtm+CJgc5
+	9tWFH0BfmGpAOvJFSCzA==
+X-Received: by 2002:a05:690c:6e83:b0:8b9:4914:1bf0 with SMTP id
+ 00721157ae682-8b94914217fmr43807887b3.27.1798656667329; Wed, 30 Dec 2026
+ 10:51:07 -0800 (PST)
+MIME-Version: 1.0
+From: Kanishka Sharma <kanishka.creats@gmail.com>
+Date: Thu, 31 Dec 2026 00:20:56 +0530
+X-Gm-Features: Aa3M54qFgDmIUJm7XAJ2NM6xT7mi7tYX_lhXLcCX3lPXvLGilmY_kAgEijc2fhc
+Message-ID: <CALEq2yR_XsCZ_Uj2QqqXROyYV94ydPKOXX6dbc3aYP0vCM7nsw@mail.gmail.com>
+Subject: 
+To: kanishkabhardwaj.1525@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000baaaea0663de63b8"
+
+--000000000000baaaea0663de63b8
+Content-Type: text/plain; charset="UTF-8"
+
+https://magical-torte-3727cb.netlify.app/?fbclid=PAT01DUAWiMPZleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpwoMIXOpFTpCQNR5Al2QEwq2DyzR60eW6c04D7ARmKlm2S2zaRdlHLa7BEQL_aem_-HJhGR3uLqA2c283r5HXaA
+
+--000000000000baaaea0663de63b8
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"auto"><a href=3D"https://magical-torte-3727cb.netlify.app/?fbcl=
+id=3DPAT01DUAWiMPZleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQy=
+NwABpwoMIXOpFTpCQNR5Al2QEwq2DyzR60eW6c04D7ARmKlm2S2zaRdlHLa7BEQL_aem_-HJhGR=
+3uLqA2c283r5HXaA">https://magical-torte-3727cb.netlify.app/?fbclid=3DPAT01D=
+UAWiMPZleHRuA2FlbQIxMABwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABpwoMIXO=
+pFTpCQNR5Al2QEwq2DyzR60eW6c04D7ARmKlm2S2zaRdlHLa7BEQL_aem_-HJhGR3uLqA2c283r=
+5HXaA</a></div>
+
+--000000000000baaaea0663de63b8--
